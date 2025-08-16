@@ -1,0 +1,61 @@
+/**
+* @name !mica
+* @author ٴzixsgpyٴ#3377
+* @description mica 
+* @version  DEV
+* @authorId 489785940546551831
+*/
+
+/*=============================================
+=                    Data                     =
+=============================================*/
+:root{
+	--subtheme: "FVUI-Mica"!important;
+	--warringmica:  "Choose ONE of the suggested themes";
+}
+:root{
+	--BGopacity: 30%;
+	--BGcolor: var(--color2);
+	--BGMica: rgba(var(--BGcolor),var(--BGopacity));
+}
+
+/*=============================================
+=                    Alert                    =
+=============================================*/
+.bg__960e4::after{
+	position: absolute;
+	left: 10px;
+
+	color: red;
+	font-size: 16px;
+	font-weight: 900;
+	filter: drop-shadow(0 0 10px currentColor);
+
+	content: var(--warring11, var(--warringdef));
+}
+
+
+
+/*=============================================
+=                    Code                     =
+=============================================*/
+
+:root {
+	--background-tertiary: var(--BGMica);
+}
+
+.bg__960e4{
+	background: none;
+}
+
+.theme-light .bar_c38106::before { /*THEME-LIGHT*/
+    position: fixed;
+	left: 50%;
+
+    content: var(--FVUI) ' (Use a dark theme)'!important;
+	color: var(--color03);
+    font-size: 16px;
+    font-weight: 900;
+	filter: drop-shadow(0 0 10px currentColor);
+}
+
